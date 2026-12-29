@@ -1,17 +1,17 @@
 # permission-review
 
-## Wejście
+## Input
 
-Lista nadanych uprawnień i funkcji aplikacji.
+A list of granted permissions and the features of each application.
 
-## Zadanie
+## Task
 
-Wskaż dostępy wymagające ręcznej oceny.
+Identify permissions that require manual review.
 
-## Wynik
+## Output
 
-Lista kontrolna bez modyfikacji urządzenia.
+Provide a checklist. Leave the device settings unchanged.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.

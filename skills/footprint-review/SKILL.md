@@ -1,17 +1,17 @@
 # footprint-review
 
-## Wejście
+## Input
 
-Własne profile wskazane przez użytkownika.
+Profiles the user identifies as their own.
 
-## Zadanie
+## Task
 
-Oceń zadeklarowaną widoczność danych.
+Assess the visibility of the information using the settings the user reports.
 
-## Wynik
+## Output
 
-Propozycje działań bez publikowania lub usuwania.
+Suggest actions without publishing or deleting anything.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.
