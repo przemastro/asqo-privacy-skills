@@ -1,0 +1,11 @@
+catalog_version: 1
+repository: przemastro/asqo-privacy-skills
+skills:
+  - id: permission-review
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/permission-review/SKILL.md
+  - id: footprint-review
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/footprint-review/SKILL.md
