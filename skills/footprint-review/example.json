@@ -1,0 +1,10 @@
+{
+  "own": true,
+  "fields": [
+    {
+      "profile": "Forum",
+      "field": "e-mail",
+      "visibility": "public"
+    }
+  ]
+}

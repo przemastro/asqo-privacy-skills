@@ -1,0 +1,15 @@
+{
+  "apps": [
+    {
+      "name": "Demo",
+      "feature": "Rozmowa",
+      "granted": [
+        "mikrofon",
+        "lokalizacja"
+      ],
+      "required": [
+        "mikrofon"
+      ]
+    }
+  ]
+}
