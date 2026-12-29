@@ -1,48 +1,34 @@
 ---
 name: permission-review
 version: 0.1.0
-description: Porównanie przyznanych dostępów z zadeklarowaną potrzebą
+description: Compare application permissions with declared needs
 ---
-# permission-review
+# Compare application permissions with declared needs
 
-## Wejście
+Provide anonymous app and feature labels plus granted and required permissions. The report flags permissions that the feature does not require. It leaves access unchanged.
 
-Lista nadanych uprawnień i funkcji aplikacji.
+## Local processing
 
-## Zadanie
+Use only approved, anonymized input. Omit personal details, credentials, device identifiers, and raw logs. The skill returns text without connecting to a network, storing data, or accessing devices.
 
-Wskaż dostępy wymagające ręcznej oceny.
-
-## Wynik
-
-Lista kontrolna bez modyfikacji urządzenia.
-
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Porównanie przyznanych dostępów z zadeklarowaną potrzebą. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+## Synthetic example
 
 ```json
 {
   "apps": [
     {
       "name": "Demo",
-      "feature": "Rozmowa",
+      "feature": "Voice call",
       "granted": [
-        "mikrofon",
-        "lokalizacja"
+        "microphone",
+        "location"
       ],
       "required": [
-        "mikrofon"
+        "microphone"
       ]
     }
   ]
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs permission-review`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs permission-review dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` from this directory. From the repository root, run `node pilot.mjs permission-review` for the synthetic example. To use an approved, sanitized input file, run `node pilot.mjs permission-review input.json`.

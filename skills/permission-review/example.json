@@ -2,13 +2,13 @@
   "apps": [
     {
       "name": "Demo",
-      "feature": "Rozmowa",
+      "feature": "Voice call",
       "granted": [
-        "mikrofon",
-        "lokalizacja"
+        "microphone",
+        "location"
       ],
       "required": [
-        "mikrofon"
+        "microphone"
       ]
     }
   ]

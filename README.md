@@ -1,10 +1,14 @@
-# ASQO · Privacy Assistant
+# ASQO · Privacy
 
-Ślad cyfrowy i przegląd dostępu aplikacji.
+These pilots run locally on authorized input. The Hub verifies the exact revision and sample output before approval. A repository update alone grants no permission. Never commit personal reports or credentials.
 
-## Planowane skille
+## Skills
 
-- [permission-review](skills/permission-review/SKILL.md)
-- [footprint-review](skills/footprint-review/SKILL.md)
+- [breach-monitor](skills/breach-monitor/SKILL.md) · 0.1.0
+- [footprint-cleanup](skills/footprint-cleanup/SKILL.md) · 0.1.0
+- [footprint-review](skills/footprint-review/SKILL.md) · 0.1.0
+- [permission-review](skills/permission-review/SKILL.md) · 0.1.0
+- [privacy-report](skills/privacy-report/SKILL.md) · 0.1.0
+- [public-footprint-monitor](skills/public-footprint-monitor/SKILL.md) · 0.1.0
 
-Status DRAFT. Specyfikacje nie nadają uprawnień i nie zawierają kodu wykonawczego. Nie umieszczaj tutaj danych osobistych, kluczy ani dzienników urządzeń.
+Run `node --test` for the synthetic test suite. For JSON pilots use `node pilot.mjs <skill-id>` to run a sample. The networking and input adapters live outside the isolated skill runtime.

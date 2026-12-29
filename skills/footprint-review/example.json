@@ -3,7 +3,7 @@
   "fields": [
     {
       "profile": "Forum",
-      "field": "e-mail",
+      "field": "email",
       "visibility": "public"
     }
   ]

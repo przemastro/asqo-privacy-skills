@@ -10,9 +10,14 @@ test('footprint-review · example and contract',async()=>{
  assert.equal(manifest.id,'footprint-review')
  assert.deepEqual(manifest.capabilities,[])
  const out=await execute(sample)
- assert.ok(out.includes("ograniczenie"),out)
+ assert.ok(out.includes("limiting visibility"),out)
  assert.equal(await execute(sample),out)
 })
 test('footprint-review · missing or inconsistent data',async()=>{
- for(const bad of [null,{},[],{"own":false,"fields":[{"profile":"Forum","field":"e-mail","visibility":"public"}]}])await assert.rejects(execute(bad))
+ for(const bad of [null,{},[],{"own":false,"fields":[{"profile":"Forum","field":"email","visibility":"public"}]}])await assert.rejects(execute(bad))
+})
+
+test('profile labels and field contents stay out of the report',async()=>{
+ const out=await execute({own:true,fields:[{profile:'aliasA',field:'aliasB',visibility:'private'}]})
+ assert.doesNotMatch(out,/aliasA|aliasB/)
 })

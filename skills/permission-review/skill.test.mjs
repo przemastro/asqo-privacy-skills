@@ -10,9 +10,15 @@ test('permission-review · example and contract',async()=>{
  assert.equal(manifest.id,'permission-review')
  assert.deepEqual(manifest.capabilities,[])
  const out=await execute(sample)
- assert.ok(out.includes("sprawdź: lokalizacja"),out)
+ assert.ok(out.includes("review location"),out)
  assert.equal(await execute(sample),out)
 })
 test('permission-review · missing or inconsistent data',async()=>{
  for(const bad of [null,{},[],{"apps":[{"name":"Demo"}]}])await assert.rejects(execute(bad))
+})
+
+test('unknown permission labels stay private',async()=>{
+ const out=await execute({apps:[{name:'aliasA',feature:'aliasB',granted:['aliasC'],required:[]}]})
+ assert.doesNotMatch(out,/aliasA|aliasB|aliasC/)
+ assert.match(out,/permission #1/)
 })
