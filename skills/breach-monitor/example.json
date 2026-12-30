@@ -1,0 +1,30 @@
+{
+  "own": true,
+  "checkedAt": "2026-12-29",
+  "approved": [
+    "p1"
+  ],
+  "checks": [
+    {
+      "subject": "p1",
+      "source": "example.org",
+      "status": "ok",
+      "breaches": [
+        {
+          "id": "b1",
+          "date": "2026-10-12",
+          "categories": [
+            "email",
+            "phone"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "p1",
+      "source": "example.net",
+      "status": "error",
+      "breaches": []
+    }
+  ]
+}

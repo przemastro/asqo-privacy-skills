@@ -1,17 +1,34 @@
-# permission-review
+---
+name: permission-review
+version: 0.1.0
+description: Compare application permissions with declared needs
+---
+# Compare application permissions with declared needs
 
-## Input
+Provide anonymous app and feature labels plus granted and required permissions. The report flags permissions that the feature does not require. It leaves access unchanged.
 
-A list of granted permissions and the features of each application.
+## Local processing
 
-## Task
+Use only approved, anonymized input. Omit personal details, credentials, device identifiers, and raw logs. The skill returns text without connecting to a network, storing data, or accessing devices.
 
-Identify permissions that require manual review.
+## Synthetic example
 
-## Output
+```json
+{
+  "apps": [
+    {
+      "name": "Demo",
+      "feature": "Voice call",
+      "granted": [
+        "microphone",
+        "location"
+      ],
+      "required": [
+        "microphone"
+      ]
+    }
+  ]
+}
+```
 
-Provide a checklist. Leave the device settings unchanged.
-
-## Constraints
-
-Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.
+Run `node --test skill.test.mjs` from this directory. From the repository root, run `node pilot.mjs permission-review` for the synthetic example. To use an approved, sanitized input file, run `node pilot.mjs permission-review input.json`.

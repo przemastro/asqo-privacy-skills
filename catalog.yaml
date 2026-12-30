@@ -1,11 +1,51 @@
 catalog_version: 1
 repository: przemastro/asqo-privacy-skills
 skills:
-  - id: permission-review
+  - id: breach-monitor
     version: 0.1.0
-    maturity: DRAFT
-    path: skills/permission-review/SKILL.md
+    maturity: PILOT
+    mode: isolated-js-v1
+    capabilities: []
+    inputs: [asqo-json]
+    outputs: [text]
+    path: skills/breach-monitor/SKILL.md
+  - id: footprint-cleanup
+    version: 0.1.0
+    maturity: PILOT
+    mode: isolated-js-v1
+    capabilities: []
+    inputs: [asqo-json]
+    outputs: [text]
+    path: skills/footprint-cleanup/SKILL.md
   - id: footprint-review
     version: 0.1.0
-    maturity: DRAFT
+    maturity: PILOT
+    mode: isolated-js-v1
+    capabilities: []
+    inputs: [asqo-json]
+    outputs: [text]
     path: skills/footprint-review/SKILL.md
+  - id: permission-review
+    version: 0.1.0
+    maturity: PILOT
+    mode: isolated-js-v1
+    capabilities: []
+    inputs: [asqo-json]
+    outputs: [text]
+    path: skills/permission-review/SKILL.md
+  - id: privacy-report
+    version: 0.1.0
+    maturity: PILOT
+    mode: isolated-js-v1
+    capabilities: []
+    inputs: [asqo-json]
+    outputs: [text]
+    path: skills/privacy-report/SKILL.md
+  - id: public-footprint-monitor
+    version: 0.1.0
+    maturity: PILOT
+    mode: isolated-js-v1
+    capabilities: []
+    inputs: [asqo-json]
+    outputs: [text]
+    path: skills/public-footprint-monitor/SKILL.md
